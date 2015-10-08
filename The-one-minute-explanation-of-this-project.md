@@ -10,7 +10,7 @@ So why would you want to have such an adaptor? Well the main reason is to **brea
 
 2 - You like the look of [Google Site Search](https://www.google.com/work/search/products/gss.html), but you're not that sure if you're going to get enough traffic / business to warrant the $100 cost, so you settle on [Bing](http://datamarket.azure.com/dataset/bing/search) instead, as that's free to start with.
 
-3 - You plug Bing into your Wordpress and use it for free for a while. But you're getting enough traffic to warrant paying for Google instead, and you want to use Google's feature set, so you set up a Google Site Search and switch.
+3 - You plug Bing into your Wordpress and use it for free for a while. But you're getting enough traffic to warrant paying for Google instead, and you want to use Google's feature set, or you just consider Google to be less evil than Microsoft (note: they aren't). So you set up a Google Site Search and switch.
 
 4 - Then (heaven forbid) there's a major problem with Wordpress - or perhaps the Drupal crowd finally convince you to switch. (My experience is that those that use either one complain about its shortcomings and wish they used the other...) But you're used to using the Trovo system, and you've still got 9 months of your Google contract left, so you'd like to use the service you've paid for. No problem - just install the TESS plugin for Drupal instead.
 
