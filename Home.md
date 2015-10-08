@@ -10,7 +10,7 @@ So why would you want to have such an adaptor? Well the main reason is to break 
 
 1 - You're building a Wordpress website but you need better, more relevant search than the out-of-the-box, "only does a vanilla text search on the contents of the database" type search that's built in.
 
-2 - You like the look of ![Google Site Search](https://www.google.com/work/search/products/gss.html), but you're not that sure if you're going to get enough traffic / business to warrant the $100 cost, so you settle on [Bing](http://datamarket.azure.com/dataset/bing/search) instead, as that's free to start with.
+2 - You like the look of [Google Site Search](https://www.google.com/work/search/products/gss.html), but you're not that sure if you're going to get enough traffic / business to warrant the $100 cost, so you settle on [Bing](http://datamarket.azure.com/dataset/bing/search) instead, as that's free to start with.
 
 3 - You plug Bing into your Wordpress and use it for free for a while. But you're getting enough traffic to warrant paying for Google instead, and you want to use Google's feature set, so you set up a Google Site Search and switch.
 
