@@ -32,4 +32,4 @@ The concept is (loosely) related to the concept of [Service Granularity](https:/
 
 [Trovo Ltd](http://www.trovo.co.uk) is a UK company that's been up and running since 2008 - it's my (Dave Gerrard's - @EpiphanyLboro) consultancy firm. Trovo specialises in search for both websites and intranets. Up until now the software's been in .Net, but as my PhD research has been in the Museum Sector, and (as far as I can tell) a LOT of museums either use Wordpress or Drupal, the time has come to port it to PHP.
 
-The main user of the .Net version is [Leicester City Council] (http://www.leicester.gov.uk/search?q=fireworks).
+The main user of the .Net version is [Leicester City Council] (http://www.leicester.gov.uk/search?q=fireworks), who have embedded it into Umbraco. One day the source of the .Net version may find it's way onto here, but in the meantime, if you'd like to implement search in .Net then get in touch.
