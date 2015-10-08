@@ -1,5 +1,3 @@
-# The one minute explanation of this project
-
 Trovo Enhanced Site Search (TESS) is (going to be) a universal adaptor for embedding site search into your LAMP or WAMP website / CMS. It will let you install a plugin into any of the main PHP-based CMSes (e.g. Wordpress and Drupal).
 
 So why would you want to have such an adaptor? Well the main reason is to break **business-related dependencies**. The diagram below explains a bit more:
