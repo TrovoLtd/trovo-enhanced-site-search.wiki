@@ -22,7 +22,9 @@ So why would you want to have such an adaptor? Well the main reason is to break 
 
 7 - So you go looking for an Open Source search engine - maybe [Apache Solr](https://lucene.apache.org/solr/) or [Elastic Search](https://www.elastic.co/webinars/get-started-with-elasticsearch?elektra=home&storm=banner) to name but two. The good news is that the TESS plugin supports either one of them, so you can switch straight from Google to either platform with a bit of config, without having to make any alterations to your website theme at all.
 
-Etc etc etc. So it's all about business agility for search, basically.
+Etc etc etc. 
+
+**So it's all about business agility for search, basically.**
 
 The concept is (loosely) related to the concept of [Service Granularity](https://en.wikipedia.org/wiki/Service_Granularity_Principle), or at least the bits of that which relate to business function.
 
