@@ -12,6 +12,6 @@ So the initial piece of work was to start getting that first thread in place - w
 
 That will be the first initial thread in place from end-to-end. Then you build new functions in piece by piece, and kind of 'thicken the thread out'. 
 
-I can't any credit for this 'thickening the thread' idea. I had it beaten into me by [Duncan McCreadie](https://www.linkedin.com/in/duncanmccreadie), and he almost certainly got it from one of the million or so books he reads a year.
+I can't take any credit for this 'thickening the thread' idea. I had it beaten into me by [Duncan McCreadie](https://www.linkedin.com/in/duncanmccreadie), and he almost certainly got it from one of the million or so books he reads a year.
 
 I'm still getting my head around how to represent this "do as little a you can at a time" idea in GitHub issues and milestones, because I haven't found a way of linking issues to issues (I don't think you can). So the Agile technique of continually breaking parent chunks of work into smaller chunks isn't that easy to do. Writing this down in the Wiki has helped, though, so perhaps the way to do it is to link things together via the Wiki?
