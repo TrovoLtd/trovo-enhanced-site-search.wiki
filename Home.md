@@ -1,1 +1,6 @@
-Welcome to the trovo-enhanced-site-search wiki!
+I'm using the Wiki for a couple of things.
+
+1. For the obvious job of **documenting stuff** at a high level.
+  * This is just [[The one minute explanation of this project]] at this point.
+2. As a **development diary**:
+  * This contains a piece about [[Getting the first thread in place]], i.e. trying to get the first simple piece of functionality running from end-to-end. This idea is based on a desire never to have too many issues open (i.e. too much Work In Progress - or WIP) at any one time.
