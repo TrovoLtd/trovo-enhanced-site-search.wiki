@@ -1,4 +1,6 @@
 First thing was installing. According to the Modern PHP book I should be using a Linux distro (even a virtual one) but I'm not turning my back on C# just yet, so I found the 14 lines of the book about Windows. That told me to go to [[http://php.net/windows]], download the .zip (from the actual download page [[http://windows.php.net/download#php-5.6]], and install it "to a directory of my choice" (i.e. "c:\PHP").
 
-It was here that I found out that I'd probably installed the wrong version of [[Apache]]. :( 
+It was here that I found out that I'd probably installed the wrong version of [[Apache]]. So the trials and tribulations of getting a more compatible version are documented on the [[Apache]] page. (The version I had might have been OK, but now I know you need to get a version of Apache and a version of PHP built with the same Visual C++ compiler - I stuck with V11 (VS 2012) though might go for the V14 (VS 2015) one when I rebuild my machine upstairs.
+
+
 
