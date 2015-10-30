@@ -6,4 +6,4 @@ Incidentally, the cUrl command the Modern PHP book lists to install Composer, wh
 
     curl -sS https://getcomposer.org/installer | php
 
-
+This works fine in the GIT bash, once the Open SSL module was enabled (as described in the [[PHP]] page).
