@@ -2,5 +2,5 @@ First thing was installing. According to the Modern PHP book I should be using a
 
 It was here that I found out that I'd probably installed the wrong version of [[Apache]]. So the trials and tribulations of getting a more compatible version are documented on the [[Apache]] page. (The version I had might have been OK, but now I know you need to get a version of Apache and a version of PHP built with the same Visual C++ compiler - I stuck with V11 (VS 2012) though might go for the V14 (VS 2015) one when I rebuild my machine upstairs.
 
-
+Next important thing - the PHP for Windows download page insists that you use the **thread safe** version of PHP with Apache. (You can use the non-thread-safe one with IIS).
 
