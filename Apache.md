@@ -2,7 +2,7 @@
 
 First things first - since last I looked they've got a bit more explicit about [how a Windows download / install is a little bit different] (http://httpd.apache.org/docs/current/platform/windows.html#down). So rather than overthinking things (or indeed thinking at all) I went to the first link and had a look at [ApacheHaus] (http://www.apachehaus.com/)...
 
-This turned out to be a big mistake, because the ApacheHaus release is built with C++ from Visual Studio 2008, and hence it's not compatible with up-to-date Windows [[PHP]]. So I had to try and take the pigging thing back off my machine. (rmdir /s Apache24).
+This turned out to be a big mistake, because the ApacheHaus release is built with C++ from Visual Studio 2008, and hence there are compatibility issues with up-to-date Windows [[PHP]]. So I had to try and take the pigging thing back off my machine. (rmdir /s Apache24). (As it turns out, there is still a version of PHP for Windows that's compatible, but just barely).
 
 Then I went to the Windows Apache Distribution recommended on the PHP Windows Download page: [Apache Lounge](http://www.apachelounge.com/). The download page gives you three versions to choose from:
 
