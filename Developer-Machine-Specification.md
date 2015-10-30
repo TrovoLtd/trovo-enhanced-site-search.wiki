@@ -1,4 +1,4 @@
-So as I'm doing this to build Wordpress and Drupal plugins in the first instance, I need a WAMP stack, an IDE and stuff that enables a decent level of automated testing.
+So as I'm doing this to build Wordpress and Drupal plugins in the first instance, I need a WAMP stack, an IDE, stuff that enables a decent level of automated testing, and the CMS applications themselves.
 
 What I'm thinking at the moment is:
 
@@ -9,14 +9,16 @@ What I'm thinking at the moment is:
 4. PHP - this is the biggest enigma, as my overall impression is that there's a lot of cruft around it. I've been muddling through with the setup on my desktop, but I've hit version compatibility problems with PHP Unit, Eclipse and Selenium. So I also need to work out a plan for updating it.
    * I think what I really need is a more up-to-date PHP book.
 
-So that's the underlying stack. Then next comes the IDE choice, of which there are a few.
+So that's the underlying stack. I could have gone for an all-in-one WAMP stack installation (like BitNami or something) but I already had MySQL on my machine, plus I probably won't ever use about 50-75% of the stuff that it would install. And I'd like to know more about the bits that I am going to use. So (for the time being at least) I'll do the four parts bit by bit.
+
+Then next comes the IDE choice, of which there are a few.
 
 1. Could pay for a PHP plugin for Visual Studio, and indeed I've been muddling through with Visual Studio for producing Wordpress themes and simple plugins. But you can't seem to do Unit Testing very easily with PHP in VS, so now I'm writing proper OO code thats a no-no.
 2. There's NetBeans, but I also do bits of Java here and there (for Lucene related stuff, mostly), so...
 3. Eclipse is functional (if a bit clunky), and lets me do PHP and Java in one IDE. So I'm going for Eclipse.
    * NetBeans might let me do this now, too - but I seem to recall that last time I looked only PHP was free..?
 
-Finally - the testing tools:
+Then - the testing tools:
 
 1. PHPUnit.
 2. MakeGood (which allows you to run tests more gracefully in Eclipse:
@@ -25,3 +27,5 @@ Finally - the testing tools:
 4. The Facebook web driver.
 
 If I ever get this to the point where there's multiple people working on it, then Jenkins might be necessary, too. But you don't really need an integration testing platform to integrate one person's code with their own code. (My code is nearly bad enough to need that, but not quite...)
+
+Finally - I'll go and get Wordpress and Drupal - but that's for another day I think...
