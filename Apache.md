@@ -1,3 +1,5 @@
+## Installing on Windows
+
 First things first - since last I looked they've got a bit more explicit about [how a Windows download / install is a little bit different] (http://httpd.apache.org/docs/current/platform/windows.html#down). So rather than overthinking things (or indeed thinking at all) I went to the first link and had a look at [ApacheHaus] (http://www.apachehaus.com/)...
 
 This turned out to be a big mistake, because the ApacheHaus release is built with C++ from Visual Studio 2008, and hence it's not compatible with up-to-date Windows [[PHP]]. So I had to try and take the pigging thing back off my machine. (rmdir /s Apache24).
@@ -22,4 +24,23 @@ and most importantly:
 **Get all the other options:** httpd -h
 
 Other than that, very similar - apart from the documentation that came with ApacheHaus was much nicer. :(
+
+## Getting Apache to play with PHP
+
+The Modern PHP book recommends using another server entirely (and indeed another Operating System entirely, too) - so I got the details quite a long way down this page: [[http://www.thesitewizard.com/php/install-php-5-apache-windows.shtml]] In a nutshell, add the following two lines to C:\Apache24\conf\httpd.conf, just after the last example of other calls to the same function...
+
+**LoadModule php5_module "c:/php/php5apache2_XXX.dll"**
+(XXX was version 4 in my case).
+
+**AddType application/x-httpd-php .php**
+
+Then restart the server from the Apache24/bin directory with httpd -k restart
+
+The tried and trusted way to test it's working is to put a file containing:
+
+    <?php 
+           phpInfo();
+    ?>
+
+called test.php in the root directory (htdocs by default) and browse to it. If it works, you should see the whole PHP config output very smartly. 
 
