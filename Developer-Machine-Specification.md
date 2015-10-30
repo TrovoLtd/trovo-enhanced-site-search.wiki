@@ -16,7 +16,7 @@ Then next comes the IDE choice, of which there are a few.
 
 1. Could pay for a PHP plugin for Visual Studio, and indeed I've been muddling through with Visual Studio for producing Wordpress themes and simple plugins. But you can't seem to do Unit Testing very easily with PHP in VS, so now I'm writing proper OO code thats a no-no.
 2. There's NetBeans, but I also do bits of Java here and there (for Lucene related stuff, mostly), so...
-3. Eclipse is functional (if a bit clunky), and lets me do PHP and Java in one IDE. So I'm going for Eclipse.
+3. [[Eclipse]] is functional (if a bit clunky), and lets me do PHP and Java in one IDE. So I'm going for [[Eclipse]].
    * NetBeans might let me do this now, too - but I seem to recall that last time I looked only PHP was free..?
 
 Then - the testing tools:
