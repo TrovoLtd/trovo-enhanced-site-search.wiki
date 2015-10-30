@@ -4,3 +4,6 @@ It was here that I found out that I'd probably installed the wrong version of [[
 
 Next important thing - the PHP for Windows download page insists that you use the **thread safe** version of PHP with Apache. (You can use the non-thread-safe one with IIS).
 
+You just download it, put it in a directory (C:\PHP) and add the directory name to the path variable. The book also suggests adding .PHP to the pathtext variable, too. (Close and reopen your command line to let the environment variable kick in).
+
+
