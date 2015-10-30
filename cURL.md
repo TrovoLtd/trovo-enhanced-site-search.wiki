@@ -2,7 +2,7 @@ The first thing to know about cUrl is that it's built into GIT, so rather than d
 
 ... if you call 'behaving fine' telling me that I was missing PHP's OpenSSL extension. (Obviously, that was behaving fine, really - it had an understandable error message).
 
-Incidentally, the cUrl command the book lists to install Composer, which is the thing I needed to install PHPUnit was:
+Incidentally, the cUrl command the Modern PHP book lists to install Composer, which is the thing I needed to install PHPUnit was:
 
     curl -sS https://getcomposer.org/installer | php
 
