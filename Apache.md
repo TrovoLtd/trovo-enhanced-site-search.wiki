@@ -1,23 +1,25 @@
 First things first - since last I looked they've got a bit more explicit about [how a Windows download / install is a little bit different] (http://httpd.apache.org/docs/current/platform/windows.html#down). So rather than overthinking things (or indeed thinking at all) I went to the first link and had a look at [ApacheHaus] (http://www.apachehaus.com/)...
 
-Here's the [ApacheHaus downloads page] (http://www.apachehaus.com/cgi-bin/download.plx). It's a case of downloading a .zip, putting it in the root of a drive (I'll go c: and then create symbolic links (mklnk?) to subfolders stored elsewhere, like in my Eclipse workspaces / GIT directories where necessary) and then starting / installing the service from the command line from the bin directory, as per the instructions in the readme that comes in the .zip.
+This turned out to be a big mistake, because the ApacheHaus release is built with C++ from Visual Studio 2008, and hence it's not compatible with up-to-date Windows [[PHP]]. So I had to try and take the pigging thing back off my machine. (rmdir /s Apache24).
 
-Installing the service adds the server to the Windows services with an Automatic startup type, too. So I should hopefully not have to start it again unless I need to restart.
+Then I went to the Windows Apache Distribution recommended on the PHP Windows Download page: [Apache Lounge](http://www.apachelounge.com/). The download page gives you three versions to choose from:
 
-These are in the readme too:
+1. VC 14 (built with the VS 2015 C++ compiler).
+2. VC 11 (built with VS 2012).
+3. VC 9 (built with VS 2008).
 
-## Other Command line options:
+So I could have used the VC9 one. However, I've got VS 2013 on my dev laptop (I should have 2015 by now but I've been busy) - so I went for the VC11 one (64 bit).
 
-**Stop Apache** httpd -k stop
+It has the same command line instructions as the ApacheHaus version, the key ones being:
 
-**Restart Apache** httpd -k restart
+**Start:** httpd -k start
+**Stop:** httpd -k stop
+**Install the service:** httpd -k install
+**Uninstall the service:** httpd -k uninstall
 
-**Uninstall Apache Service** httpd -k uninstall
+and most importantly:
 
-**Test Config Syntax** httpd -t
+**Get all the other options:** httpd -h
 
-**Version Details** httpd -V
+Other than that, very similar - apart from the documentation that came with ApacheHaus was much nicer. :(
 
-**Command Line Options List** httpd -h
-
-Running the version command confirms that the version I've got is 2.4.17, released on 9th October 2015.
