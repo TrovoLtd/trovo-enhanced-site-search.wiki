@@ -4,9 +4,9 @@ Here's the [ApacheHaus downloads page] (http://www.apachehaus.com/cgi-bin/downlo
 
 Installing the service adds the server to the Windows services with an Automatic startup type, too. So I should hopefully not have to start it again unless I need to restart.
 
-These are in the readme to0:
+These are in the readme too:
 
-Other Command line options:
+## Other Command line options:
 
 **Stop Apache** httpd -k stop
 
