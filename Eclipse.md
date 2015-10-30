@@ -5,3 +5,13 @@ First things first... I updated Luna to Service Release 2 (4.4.2).
 ## Install the PHP Development Tools (PDT)
 
 Then it was just a matter of using Help > Install New Software, selecting "All Available Sites" and searching for PHP Development Tools... which caused it to find the same plugin four times. Nice! Better than not finding it once.
+
+And that went on like that... Easy.
+
+## Get the source code
+
+GIT is built into Eclipse. There's a GIT view of the world in Eclipse, accessible in the top-right hand corner (the same place where you toggle between PHP and Java). Plus you can also create a fresh PHP project and then Import from GIT (right click on the project and import). 
+
+However, the hurdle I fell at here was that I hadn't checked the actual project files into GitHub as I hadn't got to the precise stage I'm at now - i.e. locking the developer machine spec down a bit better. (Of course, this seems a bit like the cue for a theoretical discussion about whether one should be too prescriptive about the machine spec - clearly in an Open Source project one probably shouldn't... However I'm going to save thinking about that for another day...)
+
+So - time to go to the other machine and check the project in. (It's a Kepler project, though, and this is Luna, so heaven knows what's going to happen...)
