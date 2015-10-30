@@ -4,14 +4,20 @@ Here's the [ApacheHaus downloads page] (http://www.apachehaus.com/cgi-bin/downlo
 
 Installing the service adds the server to the Windows services with an Automatic startup type, too. So I should hopefully not have to start it again unless I need to restart.
 
-These are in the readme to:
+These are in the readme to0:
 
 Other Command line options:
-Stop Apache httpd -k stop
-Restart Apache httpd -k restart
-Uninstall Apache Service httpd -k uninstall
-Test Config Syntax httpd -t
-Version Details httpd -V
-Command Line Options List httpd -h
+
+**Stop Apache** httpd -k stop
+
+**Restart Apache** httpd -k restart
+
+**Uninstall Apache Service** httpd -k uninstall
+
+**Test Config Syntax** httpd -t
+
+**Version Details** httpd -V
+
+**Command Line Options List** httpd -h
 
 Running the version command confirms that the version I've got is 2.4.17, released on 9th October 2015.
