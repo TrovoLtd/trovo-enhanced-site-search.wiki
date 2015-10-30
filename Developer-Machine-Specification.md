@@ -4,7 +4,7 @@ What I'm thinking at the moment is:
 
 1. Windows as I'm really a C# developer - I should be doing this in Umbraco really - in fact, I already have, but I haven't opened the source of that, yet.
    * At time of writing I'm on Win 7 on my laptop, and Win 8 on the desktop, but (because I just love the idea of adverts infesting my operating system) the days before I jump to Win 10 are numbered. This is partly the motivation for writing all this down now, as I'll have to set two machines up consistently, and then potentially reset one of them after that, too. 
-2. Apache - could run PHP in IIS but not many people do that in the real world. (OK, not many people run Apache under Windows in production either... But my main client's site is hosted under LAMP, and I'd rather be consistent from the web server upwards).
+2. [[Apache]] - could run PHP in IIS but not many people do that in the real world. (OK, not many people run Apache under Windows in production either... But my main client's site is hosted under LAMP, and I'd rather be consistent from the web server upwards).
 3. MySQL - I can see the tight coupling to MySQL causing the downfall of Wordpress in the fulness of time, but for the time being we're stuck with it. Though at least we can all bask in a small warm glow whenever we think of Larry Ellison having to give stuff away for free.
 4. PHP - this is the biggest enigma, as my overall impression is that there's a lot of cruft around it. I've been muddling through with the setup on my desktop, but I've hit version compatibility problems with PHP Unit, Eclipse and Selenium. So I also need to work out a plan for updating it.
    * I think what I really need is a more up-to-date PHP book.
