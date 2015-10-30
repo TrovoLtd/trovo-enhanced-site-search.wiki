@@ -1,1 +1,3 @@
-First things first - since last I looked they've got a bit more explicit about [how a Windows download / install is a little bit different] (http://httpd.apache.org/docs/current/platform/windows.html#down)
+First things first - since last I looked they've got a bit more explicit about [how a Windows download / install is a little bit different] (http://httpd.apache.org/docs/current/platform/windows.html#down). So rather than overthinking things (or indeed thinking at all) I went to the first link and had a look at [ApacheHaus] (http://www.apachehaus.com/)...
+
+Here's the [ApacheHaus downloads page] (http://www.apachehaus.com/cgi-bin/download.plx).
