@@ -24,3 +24,8 @@ When [[Composer]] is used to add external dependencies to the project, these are
 2. Clicking PHP > Include Path
 3. Adding vendor/bin as an External Directory
 
+## Getting a debugger working
+
+The first decision is XDebug versus Zend Debugger. A quick look showed that they have very similar functionality, so I picked 
+
+
