@@ -28,6 +28,6 @@ When [[Composer]] is used to add external dependencies to the project, these are
 
 The first decision is XDebug versus Zend Debugger. A quick look showed that they have very similar functionality, so I picked XDebug based on alphabetical order. :)
 
-Then you're back into the same Windows versioning issue you get with the main installation of PHP... (I.e. you need to pick versions that were built using the same C++ compiler - mine is VC11).
+Then you're back into the same Windows versioning issue you get with the main installation of PHP... (I.e. you need to pick versions that were built using the same C++ compiler - mine was the VC11, 64Bit, PHP 5.6, Thread Safe Version with a bag on the head, woofers and tweeters and slimline salad dressing).
 
 
