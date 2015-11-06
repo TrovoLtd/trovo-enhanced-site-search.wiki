@@ -50,4 +50,4 @@ This was the nastiest thing I've had to do with a computer for a **LONG TIME**. 
 
     dump-autoload
 
-... after it. I shall be billing Josh Lockhart, author of Modern PHP, for my bloody time!
+... after it, to reload the autoload files. I shall be billing Josh Lockhart, author of Modern PHP, for my bloody time!
