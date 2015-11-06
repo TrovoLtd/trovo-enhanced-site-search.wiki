@@ -30,6 +30,8 @@ The first decision is XDebug versus Zend Debugger. A quick look showed that they
 
 Then you're back into the same Windows versioning issue you get with the main installation of PHP... (I.e. you need to pick versions that were built using the same C++ compiler - mine was the VC11, 64Bit, PHP 5.6, Thread Safe Version with a bag on the head, woofers and tweeters and slimline salad dressing).
 
-Then I remembered that XDebug has the totally awesome [paste Your phpInfo() output into a form for instructions page](http://xdebug.org/wizard.php). So I did that.
+Then I remembered that XDebug has the totally awesome [paste Your phpInfo() output into a form for instructions page](http://xdebug.org/wizard.php). So I did that. And then after saying it was totally awesome it bit me in the arse! The line it asked me to paste into php.ini was wrong... it should have been:
 
+    zend_extension = php_xdebug-2.3.3-5.6-vc11-x86_64.dll
 
+... but the wizard put an "ext\" before the name of the DLL file. Anyway - I knew it was working because the debugger started working in Eclipse when you ran something from the CLI (right click on the PHP file name, select Run As > PHP CLI...)
