@@ -88,3 +88,7 @@ This is what Composer spat out when the install ran:
 	Generating autoload files
 
 So the first thing that stands out is working out what a [[Composer]] lock file is...
+
+## Configuring PHPUnit for a project.
+
+Oh my god this was a nightmare.
