@@ -16,5 +16,9 @@ The [Modern PHP book](http://shop.oreilly.com/product/0636920033868.do) suggests
 2. Packages are stored in a dedicated folder for each project. (The book suggests that composer is going to call it "vendor" whether I like it or not. I think "packages" would have been better. "external_packages" might have been even better). Then this has a git.ignore applied so none of them get pushed up here. 
 3. The composer.json file sits in the root of the project and does get pushed. Then building is a case of pulling, composing and running. (Just like that...)
 
-Here goes nothing...
+Here goes nothing - let's add the PHPUnit package to my project...
+
+... well, some stuff happened and now I have a "vendor" directory in the root of my project folder, with what can only be described as "a whole pile of stuff" in it. (Can't help but feel that [Herr PHPUnit man](https://github.com/sebastianbergmann) might be leaning a little too heavily on PHP's shiny new package manager at the moment... But at least it seems to have worked. The composer.json file only references PHPUnit, too, and not all the rest of the stuff.
+
+Composer spat a load of stuff out to the command line, too, about the [[PHPUnit]] installation, which I've added to that Wiki page.
 
