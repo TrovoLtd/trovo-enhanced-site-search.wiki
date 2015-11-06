@@ -6,6 +6,6 @@ The code is all in [GitHub](https://github.com/sebastianbergmann/phpunit) and th
 
 ## Installation
 
-The [installation page](https://phpunit.de/manual/current/en/installation.html) in the documentation lists all the packages that need to be enabled for it to work, but I'm hoping [Composer] will at least tell me, or possibly even enable them (probably not), when I try and install it with that.
+The [installation page](https://phpunit.de/manual/current/en/installation.html) in the documentation lists all the packages that need to be enabled for it to work, but I'm hoping [[Composer]] will at least tell me, or possibly even enable them (probably not), when I try and install it with that.
 
-So at this stage, it seems as if the decision I have to make is whether or not to download one PHAR for PHPUnit, or put a different PHPUnit PHAR in each project? The Composer route indicated the latter, so take a look at the Composer page to find out what I did... 
+So at this stage, it seems as if the decision I have to make is whether or not to download one PHAR for PHPUnit, or put a different PHPUnit PHAR in each project? The [[Composer]] route indicated the latter, so take a look at the Composer page to find out what I did... 
