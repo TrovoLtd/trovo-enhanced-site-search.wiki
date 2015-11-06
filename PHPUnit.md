@@ -10,6 +10,11 @@ The [installation page](https://phpunit.de/manual/current/en/installation.html) 
 
 So at this stage, it seems as if the decision I have to make is whether or not to download one PHAR for PHPUnit, or put a different PHPUnit PHAR in each project? The [[Composer]] route indicated the latter, so take a look at the Composer page to find out what I did... 
 
+Here's the code to get PHPUnit installed with Composer:
+
+    php C:\PHP\extras\composer.phar require phpunit/phpunit
+
+
 This is what Composer spat out when the install ran:
 
 	Updating dependencies (including require-dev)
