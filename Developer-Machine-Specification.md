@@ -21,7 +21,7 @@ Then next comes the IDE choice, of which there are a few.
 
 Then - the testing tools:
 
-1. PHPUnit.
+1. [[PHPUnit]].
 2. MakeGood (which allows you to run tests more gracefully in Eclipse:
    * I couldn't get PHPUnit and MakeGood to play nice on my other box, which is why muddling through has to stop and I need to formalise this).
 3. Selenium.
