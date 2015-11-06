@@ -27,3 +27,27 @@ Composer spat a load of stuff out to the command line, too, about the [[PHPUnit]
 ## Composer Lock Files
 
 The point of the lock file is to fix the dependency state to a known set of versions. Why composer.json doesn't do this, I don't know - I guess they were applying the Single Responsibility Principle. Anyway here's the documentation on it [[https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file]] - and it says you need to check the lock file in too.
+
+## Autoloading your own code...
+
+This was the nastiest thing I've had to do with a computer for a **LONG TIME**. The idea is that the namespaces in the PHP files are mapped onto the file system. Then the composer.json file has the following added to it...
+
+	"autoload":{
+    		"psr-4": {
+    			"Trovo\\TESS\\": "src/"
+    		}
+    	}
+
+... this tells the autoload.php file in the root of the vendor directory, that Composer creates, to map the vendor end of the Trovo namespaces in all the files to the src directory in the project. Thus the namespace:
+
+    Trovo\TESS\Core\Interfaces
+
+... maps onto the directory:
+
+    <<Project_Root>>/src/Core/Interfaces
+
+...**BUT ONLY** and I repeat... **BUT BLOODY ONLY** if composer is called from the command line from project root with the switch:
+
+    dump-autoload
+
+... after it. I shall be billing Josh Lockhart, author of Modern PHP, for my bloody time!
