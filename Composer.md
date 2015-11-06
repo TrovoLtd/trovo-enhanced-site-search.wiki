@@ -7,3 +7,14 @@ You invoke it from the command line by cding to the extras directory, then enter
     php composer.phar
 
 ... doing so without any parameters gives you the help file.
+
+## Managing Composer packages in projects
+
+The [Modern PHP book](http://shop.oreilly.com/product/0636920033868.do) suggests that Composer should be used to handle project dependencies. This has implications for this GitHub project, too, obviously. What would be nice is a Composer config file of some sort that I could push here for people to pull and run to get all the dependencies? Then I could git.ignore the actual folder that they all go in so only code and dependency information gets pushed and pulled... A quick look at the Composer site indicates that yes, indeed, there is a [composer.json](https://getcomposer.org/doc/04-schema.md) file that does indeed contain all the package information. So:
+
+1: Package dependencies exists at the project level (including [[PHPUnit]] - so a dependency will exist between the tests for the project and a project-specific version of [[PHPUnit]]).
+2: Packages are stored in a dedicated folder for each project. (The book suggests that composer is going to call it "vendor" whether I like it or not. I think "packages" would have been better. "external_packages" might have been even better). Then this has a git.ignore applied so none of them get pushed up here. 
+3: The composer.json file sits in the root of the project and does get pushed. Then building is a case of pulling, composing and running. (Just like that...)
+
+Here goes nothing...
+
