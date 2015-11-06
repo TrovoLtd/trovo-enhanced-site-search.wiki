@@ -17,3 +17,69 @@ This is what Composer spat out when the install ran:
     		Downloading: 100%
 
 		- Installing sebastian/version (1.0.6)
+    		Downloading: 100%
+
+		- Installing sebastian/resource-operations (1.0.0)
+		Downloading: 100%
+
+  		- Installing sebastian/global-state (1.1.1)
+    		Downloading: 100%
+
+  		- Installing sebastian/recursion-context (1.0.1)
+    		Downloading: 100%
+
+  		- Installing sebastian/exporter (1.2.1)
+    		Downloading: 100%
+
+  		- Installing sebastian/environment (1.3.2)
+    		Downloading: 100%
+
+  		- Installing sebastian/diff (1.3.0)
+    		Downloading: 100%
+
+  		- Installing sebastian/comparator (1.2.0)
+    		Downloading: 100%
+
+  		- Installing symfony/yaml (v2.7.6)
+    		Downloading: 100%
+
+  		- Installing doctrine/instantiator (1.0.5)
+    		Downloading: 100%
+
+  		- Installing phpdocumentor/reflection-docblock (2.0.4)
+    		Downloading: 100%
+
+  		- Installing phpspec/prophecy (v1.5.0)
+    		Downloading: 100%
+
+  		- Installing phpunit/php-text-template (1.2.1)
+    		Downloading: 100%
+
+  		- Installing phpunit/phpunit-mock-objects (3.0.3)
+    		Downloading: 100%
+
+  		- Installing phpunit/php-timer (1.0.7)
+    		Downloading: 100%
+
+  		- Installing phpunit/php-token-stream (1.4.8)
+    		Downloading: 100%
+
+  		- Installing phpunit/php-file-iterator (1.4.1)
+    		Downloading: 100%
+
+  		- Installing phpunit/php-code-coverage (3.0.1)
+    		Downloading: 100%
+
+  		- Installing phpunit/phpunit (5.0.8)
+    		Downloading: 100%
+
+	sebastian/global-state suggests installing ext-uopz (*)
+	phpdocumentor/reflection-docblock suggests installing dflydev/markdown (~1.0)
+	phpdocumentor/reflection-docblock suggests installing erusev/parsedown (~1.0)
+	phpunit/phpunit-mock-objects suggests installing ext-soap (*)
+	phpunit/php-code-coverage suggests installing ext-xdebug (>=2.2.1)
+	phpunit/phpunit suggests installing phpunit/php-invoker (~1.1)
+	Writing lock file
+	Generating autoload files
+
+So the first thing that stands out is working out what a [[Composer]] lock file is...
