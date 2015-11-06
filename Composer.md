@@ -18,7 +18,7 @@ The [Modern PHP book](http://shop.oreilly.com/product/0636920033868.do) suggests
 
 Here goes nothing - let's add the PHPUnit package to my project...
 
-... well, some stuff happened and now I have a "vendor" directory in the root of my project folder, with what can only be described as "a whole pile of stuff" in it. Initially I thought there was something of a degree of overkill going on, as loads of stuff was downloaded, but eventually I worked out that the book had suggested I run composer with a --dev switch on, which meant that I'd downloaded all of PHPUnit's source code, not a compiled PHAR... Messy!
+... well, some stuff happened and now I have a "vendor" directory in the root of my project folder, with what can only be described as "a whole pile of stuff" in it. Initially I thought there was something of a degree of overkill going on, as loads of stuff was downloaded. Next, I thought that the --dev switch the book told me to use was the problem (i.e. it had downloaded all the source code because of the switch), so I tried again without it - but a very similar big pile of stuff downloaded. Turns out (I think), according to the clear as day [Composer documentation](https://getcomposer.org/doc/03-cli.md) that --dev is the default behaviour. If you add a --no-dev switch then it still downloads tons of stuff, but slightly fewer tons (i.e. tests etc).
 
-Composer spat a load of stuff out to the command line, too, about the [[PHPUnit]] installation, which I've added to that Wiki page - though again, that was for the attempt with the --dev switch.
+Composer spat a load of stuff out to the command line, too, about the [[PHPUnit]] installation, which I've added to the [[PHPUnit]] Wiki page.
 
