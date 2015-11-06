@@ -24,3 +24,6 @@ However, it turns out that the key directory to put on the path, where all the b
 
 Composer spat a load of stuff out to the command line, too, about the [[PHPUnit]] installation, which I've added to the [[PHPUnit]] Wiki page.
 
+## Composer Lock Files
+
+The point of the lock file is to fix the dependency state to a known set of versions. Why composer.json doesn't do this, I don't know - I guess they were applying the Single Responsibility Principle. Anyway here's the documentation on it [[https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file]] - and it says you need to check the lock file in too.
