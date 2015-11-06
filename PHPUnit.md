@@ -1,0 +1,1 @@
+Now I'm in the wonderful world of Composer, it seems the fount of all PHPUnit knowledge these days is its [Packagist Page](https://packagist.org/packages/phpunit/phpunit). From this it appears that from version 5 onwards you need PHP 5.6 or greater.
