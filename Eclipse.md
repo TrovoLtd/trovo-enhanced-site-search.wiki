@@ -35,3 +35,11 @@ Then I remembered that XDebug has the totally awesome [paste Your phpInfo() outp
     zend_extension = php_xdebug-2.3.3-5.6-vc11-x86_64.dll
 
 ... but the wizard put an "ext\" before the name of the DLL file. Anyway - I knew it was working because the debugger started working in Eclipse when you ran something from the CLI (right click on the PHP file name, select Run As > PHP CLI...)
+
+## Getting nicer looking Unit Tests to work
+
+It didn't take too long to conclude that the command line interface for PHPUnit is a pain. So it was time to try [[getting PHPUnit Tests to run in Eclipse]](http://blog.loftdigital.com/running-phpunit-tests-in-eclipse-pdt). Most of the pre-requisite bits of setup had already been done - and I'd tried to do this on my other machine before but failed at the phpunit.xml part because my copy of PHPUnit was woefully out of date. 
+
+However - still didn't bloody work. It fell over because it couldn't find a class:
+
+    Fatal error: Class 'PHPUnit_Util_Configuration' not found in C:\eclipse\eclipse\plugins\com.piece_framework.makegood.stagehandtestrunner_3.1.1.v201409021510\resources\php\vendor\piece\stagehand-testrunner\src\DependencyInjection\PHPUnitConfigurationFactory.php on line 70
