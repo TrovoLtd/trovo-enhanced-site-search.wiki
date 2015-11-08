@@ -38,7 +38,7 @@ Then I remembered that XDebug has the totally awesome [paste Your phpInfo() outp
 
 ## Getting nicer looking Unit Tests to work
 
-It didn't take too long to conclude that the command line interface for PHPUnit is a pain. So it was time to try [[getting PHPUnit Tests to run in Eclipse]](http://blog.loftdigital.com/running-phpunit-tests-in-eclipse-pdt). Most of the pre-requisite bits of setup had already been done - and I'd tried to do this on my other machine before but failed at the phpunit.xml part because my copy of PHPUnit was woefully out of date. 
+It didn't take too long to conclude that the command line interface for PHPUnit is a pain. So it was time to try [getting PHPUnit Tests to run in Eclipse](http://blog.loftdigital.com/running-phpunit-tests-in-eclipse-pdt). Most of the pre-requisite bits of setup had already been done - and I'd tried to do this on my other machine before but failed at the phpunit.xml part because my copy of PHPUnit was woefully out of date. 
 
 However - still didn't bloody work. It fell over because it couldn't find a class:
 
