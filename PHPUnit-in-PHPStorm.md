@@ -6,6 +6,7 @@ And after much wailing and gnashing of teeth, I managed to get some Unit Tests t
 
 So I went on a hunt for fresh IDEs, and [[PHPStorm]] was the first I had a look at. (I took a look at Zend Studio too, but both of these are in the realms of having to be paid for, and PHPStorm comes under a per-seat license, while Zend is per client. As I want to be able to code on my laptop and desktop, I don't want to pay twice. So PHPStorm is in pole position currently.
 
+
 So...
 
 ### Getting tests to run in PHP Storm with PHPUnit downloaded using Composer
@@ -30,6 +31,11 @@ The PHPUnit settings in this Settings file needed the following, er, settings to
 1. Select "Use Custom Autoloader" and select the path to the vendor/autoload.php file setup by composer.
     * Note - if you use vendor/autoload.php then you are back in the glorious world of having to add an autoload command to composer.json and running dump-autoload to get PHPUnit to resolve the namespaces of the classes you're testing. See the [[Composer]] page for more about this. The wonderful "can't find the class" error will get spat back out of PHPUnit until it can resolve the namespaces correctly.
 2. Point "default configuration file" to a phpunit.xml file created in the root directory (or wherever) as per the discussion in the [[PHPUnit]] page.
+3. Setup a Run Configuration under Run > Edit Configurations > PHPUnit. I selected the Defined In The Configuration File setting and pointed it at the phpunit.xml file.
+    * Then some sort of magic happened to create a PHPUnit run / debug configuration in at the top of the navigation. This needed the Test Runner "Test Scope" setting to the tests directory. Or alternatively, pointing it at the phpunit.xml file worked.
 
+Then (after hitting the "where's the class" error a couple of times), running the tests is a matter of selecting Run > Run phpunit.xml, or hitting Shift F10 does it too.
 
- 
+And, glory be, getting the debugger running was a matter of **Putting a breakpoint in the code and selecting Run > Debug phpunit.xml**, or hitting Shift > F9. Then there's a watch window and all sorts of lovely stuff.
+
+So - so far PHPStorm does what I need it too. Next stop, getting it working with GitHub.
