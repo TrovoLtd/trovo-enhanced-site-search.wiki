@@ -4,7 +4,7 @@ The showstopper was trying to get Unit Tests running under a debugger in the IDE
 
 Anyway - the Eclipse / MakeGood based way of doing it, as described below, just doesn't work. And reporting the issue on the MakeGood GitHub didn't get any kind of response in a whole week - so it seems to be **DEAD**.
 
-Onto the next IDE. Trying JetBrains PHPStorm next, which costs, but it's a per-seat license, so I want one that I can pay for once and run on my desktop and laptop.
+Onto the next IDE. Trying JetBrains [[PHPStorm]] next, which costs, but it's a per-seat license, so I want one that I can pay for once and run on my desktop and laptop.
 
 I'll keep the below in the Wiki in case anyone else is falling down the same rabbit hole I did... They may search for things, find this and then learn from my mistake. Plus I may resurrect it one day if anyone ever gets back to me...
 
