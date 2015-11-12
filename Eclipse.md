@@ -1,3 +1,13 @@
+**OK so the deal with Eclipse is that I tried to get it running for a couple of days, and it just didn't want to play...**
+
+The showstopper was trying to get Unit Tests running under a debugger in the IDE itself. Though it seems debugging Unit tests is just too hard full stop in PHP... Obviously it's possible, but seemingly not in any kind of straightforward way - I haven't found anything about it on the PHPUnit website itself, though, which is a worry.
+
+Anyway - the Eclipse / MakeGood based way of doing it, as described below, just doesn't work. And reporting the issue on the MakeGood GitHub didn't get any kind of response in a whole week - so it seems to be **DEAD**.
+
+Onto the next IDE. Trying JetBrains PHPStorm next, which costs, but it's a per-seat license, so I want one that I can pay for once and run on my desktop and laptop.
+
+I'll keep the below in the Wiki in case anyone else is falling down the same rabbit hole I did... They may search for things, find this and then learn from my mistake. Plus I may resurrect it one day if anyone ever gets back to me...
+
 My laptop is the more up-to-date machine as it has Eclipse Luna on it. Is it worth moving to Mars? It might be, but I'll do that on my desktop first when I nuke it (once I've got a dev env properly set up for PHP etc).
 
 First things first... I updated Luna to Service Release 2 (4.4.2).
