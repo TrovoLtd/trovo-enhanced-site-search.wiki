@@ -10,8 +10,7 @@ The way I got it going was:
 2. Use [[Composer]] to add the following dependencies to your project:
   * PHPUnit/PHPUnit
   * Facebook/Webdriver
-
-Wire up PHPUnit as described in the [[PHPUnit in PHPStorm]] page.
+3. Wire up PHPUnit as described in the [[PHPUnit in PHPStorm]] page.
 
 Use the code from this page: [[http://codeception.com/11-12-2013/working-with-phpunit-and-selenium-webdriver.html#.VliQ478qCT8]] to setup a WebDriver object that opens FireFox and browses to a URL with it.
 
