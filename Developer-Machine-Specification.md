@@ -16,15 +16,16 @@ Then next comes the IDE choice, of which there are a few.
 
 1. Could pay for a PHP plugin for Visual Studio, and indeed I've been muddling through with Visual Studio for producing Wordpress themes and simple plugins. But you can't seem to do Unit Testing very easily with PHP in VS, so now I'm writing proper OO code thats a no-no.
 2. There's NetBeans, but I also do bits of Java here and there (for Lucene related stuff, mostly), so...
-3. [[Eclipse]] is functional (if a bit clunky), and lets me do PHP and Java in one IDE. So I'm going for [[Eclipse]].
+3. [[Eclipse]] seemed functional (if a bit clunky), and lets me do PHP and Java in one IDE. So originally I went for [[Eclipse]]. BIG MISTAKE - Eclipse is all out of date, you can't do anything with [[Composer]] or [[PHPUnit]] in it really...
    * NetBeans might let me do this now, too - but I seem to recall that last time I looked only PHP was free..?
+4. So I went for [[PHPStorm]] instead. Going to have to pay for it, (£150) but I got a debugger and some unit tests working together with it. Never managed that in Eclipse.
 
 Then - the testing tools:
 
 1. [[PHPUnit]].
 2. MakeGood (which allows you to run tests more gracefully in Eclipse:
-   * I couldn't get PHPUnit and MakeGood to play nice on my other box, which is why muddling through has to stop and I need to formalise this).
-3. Selenium.
+   * I couldn't get PHPUnit and MakeGood to play nice on my other box, which is why muddling through has to stop and I need to formalise this). TURNS OUT - I couldn't get this working here, either, cos it's borked. Wish the people that have left documentation about it online would take it down, really.
+3. [[Selenium]].
 4. The Facebook web driver.
 
 If I ever get this to the point where there's multiple people working on it, then Jenkins might be necessary, too. But you don't really need an integration testing platform to integrate one person's code with their own code. (My code is nearly bad enough to need that, but not quite...)
