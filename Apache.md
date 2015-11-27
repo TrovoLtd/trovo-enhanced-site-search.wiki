@@ -44,3 +44,7 @@ The tried and trusted way to test it's working is to put a file containing:
 
 called test.php in the root directory (htdocs by default) and browse to it. If it works, you should see the whole PHP config output very smartly. 
 
+## Setting up a Virtual Host for WordPress
+
+Here's motherlode of info from Apache about [Virtual Hosts](https://httpd.apache.org/docs/2.2/vhosts/index.html).
+
