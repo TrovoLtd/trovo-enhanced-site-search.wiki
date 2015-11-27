@@ -8,5 +8,5 @@ The way I got it going was:
 
 1. Downloaded the all in one [Selenium Server .jar](http://docs.seleniumhq.org/download/) - click the "standalone server" link near the top.
 2. Use [[Composer]] to add the following dependencies to your project:
-  # PHPUnit/PHPUnit
-  # Facebook/Webdriver
+  * PHPUnit/PHPUnit
+  * Facebook/Webdriver
