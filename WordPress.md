@@ -19,3 +19,7 @@ The next bit of fun was to try and get a Virtual Host for WordPress running in A
 3. Browse to wordpress-dev.local.domain - and lo and behold it should be there...
 
 As this is an [[Apache]] thing, basically, I've noted it on the [[Apache]] page.
+
+Then the next thing was getting the MySQL PHP Extension switched on. Dead easy - just uncommenting another PHP extension as described in the [[PHP]] page.
+
+Finally - setup a MySQL account and an empty database for it, give the account permissions over the database (I selected all for dev, which was probably a bit too much), browse to the Wordpress site and run the setup. Really easy.
