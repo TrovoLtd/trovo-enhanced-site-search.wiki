@@ -11,8 +11,7 @@ The way I got it going was:
   * PHPUnit/PHPUnit
   * Facebook/Webdriver
 3. Wire up PHPUnit as described in the [[PHPUnit in PHPStorm]] page.
-
-Use the code from this page: [[http://codeception.com/11-12-2013/working-with-phpunit-and-selenium-webdriver.html#.VliQ478qCT8]] to setup a WebDriver object that opens FireFox and browses to a URL with it.
+4. Use the code from this page: [[http://codeception.com/11-12-2013/working-with-phpunit-and-selenium-webdriver.html#.VliQ478qCT8]] to setup a WebDriver object that opens FireFox and browses to a URL with it.
 
 Note - I also had to add "use" statements at the top of the example code for:
 
