@@ -18,4 +18,12 @@ So - there's a few ways of resetting Windows to point to the actual location (c:
 
 I expect enabling other extensions will be a matter of uncommenting bits and restarting Apache from now on. Here's hoping.
 
- 
+## Installing the MySQL extension
+
+So here's the next one that's missing. My Dev machine already has MySQL on it, but PHP doesn't know that yet. I found this out when trying to get [[WordPress]] going and got this error. 
+
+    Your PHP installation appears to be missing the MySQL extension which is required by WordPress.
+
+I'm going to follow my advice above and see if I can wing it just by looking at php.ini and uncommenting something.
+
+Oooh. Easy as you like. :)
