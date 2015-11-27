@@ -46,5 +46,16 @@ called test.php in the root directory (htdocs by default) and browse to it. If i
 
 ## Setting up a Virtual Host for WordPress
 
-Here's motherlode of info from Apache about [Virtual Hosts](https://httpd.apache.org/docs/2.2/vhosts/index.html).
+Here's motherlode of info from Apache about [Virtual Hosts](https://httpd.apache.org/docs/2.2/vhosts/index.html). I want a [Name-based Virtual Host](https://httpd.apache.org/docs/2.2/vhosts/index.html), so that involves adding some Virtual Host config to Apache's configuration. However the page I've just linked to DOESN'T mention adding the config to the Virtual Hosts config file, in Apache's extras folder. More on this later.
+
+First things first - adding a local domain name to the dev machine's hosts file in:
+
+    C:\Windows\System32\drivers\etc 
+
+... you have to run Notepad as an Admin to open hosts so you can edit it. Then add a line at the foot...
+
+    127.0.0.1     wordpress-dev.local.domain
+
+
+
 
