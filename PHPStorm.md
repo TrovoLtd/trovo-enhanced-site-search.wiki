@@ -36,3 +36,18 @@ The way this project is set up I needed to:
 I also need to get the namespaces working between the two parts of the project, too.
 
 Then I need to setup [[Selenium]] tests for the WordPress plugin in the tests folder of the project, too.
+
+So the motherlode of information about these sorts of deployments in PHPStorm is here:
+
+[[https://confluence.jetbrains.com/display/PhpStorm/Deploying+PHP+applications+with+PhpStorm]]
+
+From this, I worked out that...
+
+1. You have to set up a deployment in Settings > Build / Execution / Deployment > Deployment
+2. You can create multiple folder mappings for each deployment, but you have to have created the folder structure first.
+
+Then once you've got the mappings correct, you can deploy in a few ways:
+
+1. File by file, (or folder by folder) by right clicking on the file you want to upload in the Project browser and selecting "Upload To..."
+    * If you've got the file open in the editor, Tools > Deployment > Upload To XXXX will work for that file, too.
+2. Opening the Remote Host Window (Tools > Deployment > Browse Remote Host) and dragging and dropping.
