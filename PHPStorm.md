@@ -23,3 +23,16 @@ Anyway - eventually I got it working, some tests passing and the debugger runnin
 So - going back to the Namespaces section - here's a [clear as mud help page about Namespaces in PHPStorm](https://confluence.jetbrains.com/display/PhpStorm/PHP+Namespaces+and+PSR+Support+in+PhpStorm#PHPNamespacesandPSRSupportinPhpStorm-PSR-4support) - what I eventually worked out from it is that there are some Directory Settings in the (not 'Project' any more) Settings configuration (File > Settings). Clicking on the name of the project in the left-hand window exposes the link to open the Directories settings, and these allow you to label directories as source and test directories. Doing so then causes the directory name to appear in the left hand side of the window (under source or test), with a magic "P" next to the directory name. Clicking the P allows you to set the root of the namespace for that directory, and then this can either be added as the root of your namespace by hand in your code, or the IDE will create it for you when you set up a new class...
 
 ... **BUT** you still have to autoload the root of the namespace into the composer autoloader (if you want to use that) by editing the composer.json and running dump-autoload. You have to do this for PHPUnit to be able to find classes with those namespaces when you're testing them, if using the composer autoloader, for instance.
+
+### Deploying with PHP Storm
+
+The below describes deploying to WordPress, which is the first plugin I'm getting working. 
+
+The way this project is set up I needed to:
+
+1. Deploy a WordPress plugin to a folder in the wp-content/plugins folder in my local Wordpress instance.
+2. Deploy the Core parts of the codebase (i.e. the bits that integrate with the search providers) as a sub-directory of the plugin folder (they're in a completely separate part of the codebase, as they're not specific to any one plugin).
+
+I also need to get the namespaces working between the two parts of the project, too.
+
+Then I need to setup [[Selenium]] tests for the WordPress plugin in the tests folder of the project, too.
