@@ -51,3 +51,7 @@ Then once you've got the mappings correct, you can deploy in a few ways:
 1. File by file, (or folder by folder) by right clicking on the file you want to upload in the Project browser and selecting "Upload To..."
     * If you've got the file open in the editor, Tools > Deployment > Upload To XXXX will work for that file, too.
 2. Opening the Remote Host Window (Tools > Deployment > Browse Remote Host) and dragging and dropping.
+
+## PHP Storm and Git / GitHub
+
+The main howto is here: [[https://www.jetbrains.com/phpstorm/help/pushing-changes-to-the-upstream-git-push.html]]. The way I first got it working was by committing locally and then using the VCS > Git > Push command, after first setting my GitHub username and password up in Settings > Version Control > GitHub.
