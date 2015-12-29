@@ -63,7 +63,9 @@ To check it's worked, open a command window and:
 ... and you should see four packets of data returned from 127.0.0.1. So this means that your local machine can process requests for the wordpress-dev.local.domain domain name. The next thing, then, is to tell Apache to listen for that domain name and root those requests to the [[WordPress]] folder that you've gitted all the WordPress files into. To do that:
 
 1. Open the file C:\Apache24\conf\extra\http-d-vhosts.conf in Notepad
-2. Edit one of the bits of sample Virtual Host config as follows (with the path to the actual WordPress location obvs):
+2. Edit one of the bits of sample Virtual Host config as per the code snippet below (with the path to the actual WordPress location obvs):
+3. You might also need to uncomment the line that includes http-d-vhosts.conf in the main httpd.conf file (one directory back up in the Apache config). 
+
 
      <VirtualHost *:80>
           ServerAdmin david.gerrard@trovo.co.uk
@@ -74,7 +76,7 @@ To check it's worked, open a command window and:
           CustomLog "logs/wordpress-dev-custom.log" common
      </VirtualHost>
 
-3. You might also need to uncomment the line that includes http-d-vhosts.conf in the main httpd.conf file (one directory back up in the Apache config). 
+
 
 ### Getting the permissions right
 
