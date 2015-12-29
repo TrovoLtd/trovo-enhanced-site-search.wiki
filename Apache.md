@@ -65,14 +65,14 @@ To check it's worked, open a command window and:
 1. Open the file C:\Apache24\conf\extra\http-d-vhosts.conf in Notepad
 2. Edit one of the bits of sample Virtual Host config as follows (with the path to the actual WordPress location obvs):
 
-    <VirtualHost *:80>
-        ServerAdmin david.gerrard@trovo.co.uk
-        DocumentRoot "C:\GIT\Wordpress\WordPress"
-        ServerName wordpress-dev.local.domain
-        ServerAlias wordpress-dev.local.domain
-        ErrorLog "logs/wordpress-dev-error.log"
-        CustomLog "logs/wordpress-dev-custom.log" common
-    </VirtualHost>
+     <VirtualHost *:80>
+          ServerAdmin david.gerrard@trovo.co.uk
+          DocumentRoot "C:\GIT\Wordpress\WordPress"
+          ServerName wordpress-dev.local.domain
+          ServerAlias wordpress-dev.local.domain
+          ErrorLog "logs/wordpress-dev-error.log"
+          CustomLog "logs/wordpress-dev-custom.log" common
+     </VirtualHost>
 
 3. You might also need to uncomment the line that includes http-d-vhosts.conf in the main httpd.conf file (one directory back up in the Apache config). 
 
@@ -82,9 +82,9 @@ The next hurdle was getting the directory permissions sorted for the folder that
 
 To unlock the permissions, you need to add an extra <Directory> directive to the Apache config. I put the directory into the http-d-vhosts.conf file right underneath the Virtual Host directive. For speed I copied the default one from httpd.conf, but I realise I may have to go back and edit it later when certain things don't work (e.g. .htaccess address forwarding, for example, which is pretty fundamental to WordPress and everything else these days).
 
-Here's what I put in;
+Here's what I put in:
 
-    <Directory "c:/Apache24/htdocs">
+    <Directory "d:/GIT/Wordpress">
 
         Options Indexes FollowSymLinks
 
