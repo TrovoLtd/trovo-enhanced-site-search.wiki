@@ -67,14 +67,14 @@ To check it's worked, open a command window and:
 3. You might also need to uncomment the line that includes http-d-vhosts.conf in the main httpd.conf file (one directory back up in the Apache config). 
 
 
-     <VirtualHost *:80>
+    <VirtualHost *:80>
           ServerAdmin david.gerrard@trovo.co.uk
           DocumentRoot "C:\GIT\Wordpress\WordPress"
           ServerName wordpress-dev.local.domain
           ServerAlias wordpress-dev.local.domain
           ErrorLog "logs/wordpress-dev-error.log"
           CustomLog "logs/wordpress-dev-custom.log" common
-     </VirtualHost>
+    </VirtualHost>
 
 
 
