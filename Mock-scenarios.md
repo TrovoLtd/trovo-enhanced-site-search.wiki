@@ -4,4 +4,6 @@ The point of the mock library is that you can install Trovo Enhanced Site Search
 
 So the following table gives the search terms and the scenarios / various types of behaviour they trigger:
 
-| Search Term | Scenario
+| Search Term | Scenario | Description |
+|---|---|---|
+| striving | Returns a single result | The most straightforward scenario - best to start with this one |
