@@ -55,3 +55,7 @@ Then once you've got the mappings correct, you can deploy in a few ways:
 ## PHP Storm and Git / GitHub
 
 The main howto is here: [[https://www.jetbrains.com/phpstorm/help/pushing-changes-to-the-upstream-git-push.html]]. The way I first got it working was by committing locally and then using the VCS > Git > Push command, after first setting my GitHub username and password up in Settings > Version Control > GitHub.
+
+## PHP Storm moans about multiple class declarations
+
+This is happening because I'm developing against a local instance of WordPress, and I've set PhPStorm up to reference WordPress as an external library. So now when I deploy my objects to my WordPress plugin, it refers to them there, as well as in the project. Paf! I ought to set it up to ignore them or I'll miss any real warnings. Oh - and I found this by following the advice half way down [this page](https://laracasts.com/discuss/channels/general-discussion/phpstorm-warning-multiple-definitions-exists-for-class) - click in the warning and hit CTRL+B. 
