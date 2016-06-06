@@ -100,4 +100,18 @@ I've taken the comments out - there are links to the proper documentation in the
 
 Next error - [[PHP]] didn't have it's MySQL module installed. So at least Apache seems to have stopped barking (for now...)
 
+## Getting .htaccess URL Rewriting to work
+
+I got the basic how to for this from here:
+
+[Enabling mod_rewrite on Windows Apache](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting#comment-485522)
+
+It's basically a process of:
+
+1. Uncommenting the mod_rewrite line in httpd.conf
+2. Editing the extra directory info for the WordPress directory that I added to extras/httpd-vhosts.conf so that AllowOverride is set to all.
+3. Restarting apache from c:\Apache24\bin with httpd -k restart
+
+And as if by magic, my local Wordpress site's links all started working. Hurray!
+
 
