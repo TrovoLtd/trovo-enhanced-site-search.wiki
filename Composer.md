@@ -46,8 +46,8 @@ This was the nastiest thing I've had to do with a computer for a **LONG TIME**. 
 
     <<Project_Root>>/src/Core/Interfaces
 
-...**BUT ONLY** and I repeat... **BUT BLOODY ONLY** if composer is called from the command line from project root with the switch:
+...**BUT ONLY** and I repeat... **BUT BLOODY ONLY** if composer is called from the command line from project root with the dump-autoload switch:
 
-    dump-autoload
+    php C:\PHP\extras\composer.phar dump-autoload
 
 ... after it, to reload the autoload files. I shall be billing Josh Lockhart, author of Modern PHP, for my bloody time!
